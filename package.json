@@ -1,0 +1,26 @@
+{
+  "name": "nuxt4-playwright-starter",
+  "version": "1.0.0",
+  "description": "Nuxt 4 + Playwright + Docker + GitHub Actions starter",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "start": "nuxt preview",
+    "generate": "nuxt generate",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "nuxt": "^4.4.0",
+    "vue": "^3.5.0",
+    "vue-router": "^5.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@nuxt/devtools": "latest",
+    "typescript": "^5.4.0"
+  }
+}

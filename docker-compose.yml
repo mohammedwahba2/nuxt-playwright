@@ -1,0 +1,29 @@
+services:
+  app:
+    build:
+      context: .
+      target: runner
+    ports:
+      - "3000:3000"
+
+  app-dev:
+    build:
+      context: .
+      target: builder
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    command: npm run dev
+
+  playwright:
+    image: mcr.microsoft.com/playwright:v1.44.0-jammy
+    working_dir: /app
+    volumes:
+      - .:/app
+    depends_on:
+      - app
+    environment:
+      - BASE_URL=http://app:3000
+    command: npx playwright test

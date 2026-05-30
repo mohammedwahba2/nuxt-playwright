@@ -1,0 +1,8 @@
+.nuxt
+.output
+node_modules
+.env
+test-results/
+playwright-report/
+*.log
+.DS_Store
