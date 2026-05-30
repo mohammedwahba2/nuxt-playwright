@@ -54,6 +54,8 @@ docker compose up playwright
 ```
 
 ## Project Structure
+
+```
 nuxt-playwright/
 ├── app/
 │   ├── composables/
@@ -74,6 +76,7 @@ nuxt-playwright/
 ├── docker-compose.yml
 ├── nuxt.config.ts
 └── playwright.config.ts
+```
 
 ## Scripts
 
