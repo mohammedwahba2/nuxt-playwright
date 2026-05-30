@@ -1,46 +1,36 @@
-# Nuxt 4 + Playwright Starter 🚀
+# nuxt-playwright
 
-> A **Nuxt 4** + **Playwright** starter with **Docker** and **GitHub Actions** — zero config, production ready.
-
-![CI](https://github.com/YOUR_USERNAME/nuxt4-playwright-starter/actions/workflows/ci.yml/badge.svg)
-![Nuxt](https://img.shields.io/badge/Nuxt-4.x-00DC82?logo=nuxt.js)
-![Playwright](https://img.shields.io/badge/Playwright-1.44-2EAD33?logo=playwright)
-![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker)
-![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript)
-
-## Why I built this
-
-Setting up Nuxt 4 with proper E2E testing takes time — configuring Playwright, wiring up Docker, getting CI to run tests across multiple browsers. I kept repeating the same setup on every project, so I put it all together in one starter that just works.
+Nuxt 4 + Playwright starter. I got tired of setting up the same testing boilerplate on every project — Playwright config, Docker, GitHub Actions CI across multiple browsers. So I built this once and made it reusable.
 
 Clone it, run `npm install`, and you're ready to write tests.
 
-## ✨ What's included
+## What's included
 
-- ⚡ Nuxt 4 with the new `app/` directory structure
-- 🎭 Playwright E2E testing across Chrome, Firefox, Safari, and Mobile
-- 📦 Page Object Model pattern — tests are clean and maintainable
-- 🐳 Docker + docker-compose for dev and production
-- ⚙️ GitHub Actions CI — all browsers tested on every push
-- 🔷 TypeScript strict mode throughout
-- 🧪 API testing with Playwright request fixtures
+- Nuxt 4 with the new `app/` directory structure
+- Playwright E2E testing across Chrome, Firefox, Safari, and Mobile
+- Page Object Model pattern — tests stay clean as the project grows
+- Docker + docker-compose for dev and production
+- GitHub Actions CI — all browsers tested on every push
+- TypeScript strict mode throughout
+- API testing with Playwright request fixtures
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/nuxt4-playwright-starter.git
-cd nuxt4-playwright-starter
+git clone https://github.com/mohammedwahba2/nuxt-playwright.git
+cd nuxt-playwright
 npm install
 npx playwright install
 npm run dev
 ```
 
-## 🧪 Running Tests
+## Running Tests
 
 ```bash
 # Run all tests
 npm test
 
-# Open Playwright UI (recommended)
+# Open Playwright UI
 npm run test:ui
 
 # See the browser while tests run
@@ -50,42 +40,42 @@ npm run test:headed
 npm run test:report
 ```
 
-## 🐳 Docker
+## Docker
 
 ```bash
-# Production build
+# Production
 docker compose up app
 
 # Development with hot reload
 docker compose up app-dev
 
-# Run E2E tests inside Docker
+# Run tests inside Docker
 docker compose up playwright
 ```
 
-## 📁 Project Structure
-nuxt4-playwright-starter/
+## Project Structure
+nuxt-playwright/
 ├── app/
-│   ├── composables/       # useApi and other composables
-│   ├── layouts/           # default.vue
-│   ├── pages/             # index.vue, about.vue, error.vue
+│   ├── composables/
+│   ├── layouts/
+│   ├── pages/
 │   └── app.vue
-├── server/api/            # hello.get.ts
+├── server/api/
 ├── tests/e2e/
-│   ├── fixtures/          # shared test data
-│   ├── pages/             # Page Object Models
-│   ├── support/           # base classes
+│   ├── fixtures/
+│   ├── pages/          # Page Object Models
+│   ├── support/
 │   ├── home.spec.ts
 │   ├── about.spec.ts
 │   ├── navigation.spec.ts
 │   └── api.spec.ts
-├── .github/workflows/     # ci.yml
+├── .github/workflows/
 ├── Dockerfile
 ├── docker-compose.yml
 ├── nuxt.config.ts
 └── playwright.config.ts
 
-## 📖 Scripts
+## Scripts
 
 | Command | Description |
 |---|---|
@@ -96,6 +86,6 @@ nuxt4-playwright-starter/
 | `npm run test:report` | Open HTML report |
 | `npm run typecheck` | TypeScript check |
 
-## Why Playwright over Cypress
+## Why Playwright
 
-Faster, true multi-browser support out of the box, better TypeScript, and actively developed by Microsoft. For new projects starting in 2025+ there's no reason to reach for Cypress.
+Faster than Cypress, true multi-browser support out of the box, better TypeScript, and actively maintained by Microsoft. For any new project in 2025+ I wouldn't reach for Cypress.
